@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Silvris",
+  "classifications": [ "BepInEx", "FFPR"],
+  "identity": "FFPRTemplatePlugin",
+  "name": "FFPR Template Plugin",
+  "description": "Template for a BepInEx plugin for the FINAL FANTASY PIXEL REMASTERS",
+  "shortName": "FFPRTemplatePlugin",
+  "sourceName": "TemplateProject",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "preferNameDirectory": true
+}
